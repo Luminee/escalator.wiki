@@ -8,7 +8,8 @@ php artisan vendor:publish
 
 ## In Lumen
 
-### copy `escalator.php` from `/vendor/luminee/escalator/config` to `/config` folder
+copy `escalator.php` from 
+`/vendor/luminee/escalator/config` to `/config` folder
 
 ## Configuration
 
